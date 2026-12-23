@@ -13,15 +13,13 @@ FILES = (
     "references/connections.md",
     "references/first-use.md",
     "references/live-checks.md",
+    "LICENSE",
 )
 
 
 def build():
-    names = list(FILES)
-    if (ROOT / "LICENSE").is_file():
-        names.append("LICENSE")
     payload = {}
-    for name in names:
+    for name in FILES:
         path = ROOT / name
         if path.resolve() != path:
             raise ValueError(f"Refusing a linked file at {name}")
@@ -41,7 +39,7 @@ def build():
             if href.startswith(("https://", "#")):
                 continue
             target = (path.parent / href.split("#")[0]).resolve()
-            if target not in {ROOT / f for f in names}:
+            if target not in {ROOT / f for f in FILES}:
                 raise ValueError(f"Unpackaged link in {name}")
         payload[f"{SLUG}/{name}"] = data
 

@@ -41,4 +41,12 @@ Run the following from the repository root with Python 3.9 or newer.
 python3 package.py
 ```
 
-The script checks local references and builds `dist/use-agent700.zip` from the listed skill files. Review the archive, test discovery and private setup separately, then attach the ZIP and current PDF to a tagged GitHub release.
+The script checks local references and builds `dist/use-agent700.zip` from the listed skill files and the license notice. Review the archive, test discovery and private setup separately, then attach the ZIP and current PDF to a tagged GitHub release.
+
+## License
+
+Copyright (c) 2026 Level Up Development LLC.
+
+The skill, packaging code and setup guide are available under the [MIT License](LICENSE). You may use, adapt and redistribute them, including commercially. Keep the copyright and permission notices with copies or substantial portions.
+
+Access to the Agent700 service is separate. This license grants no API credentials, credits or trademark rights.
