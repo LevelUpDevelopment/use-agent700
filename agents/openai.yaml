@@ -1,0 +1,6 @@
+interface:
+  display_name: "Use the Agent700 API"
+  short_description: "Discover where Agent700 fits and how to use its API"
+  default_prompt: "Use $use-agent700 to assess this workflow and show a small example without calling the live API."
+policy:
+  allow_implicit_invocation: true
